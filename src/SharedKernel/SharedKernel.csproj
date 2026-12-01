@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>McpStarter.SharedKernel</RootNamespace>
+    <AssemblyName>McpStarter.SharedKernel</AssemblyName>
+  </PropertyGroup>
+
+</Project>

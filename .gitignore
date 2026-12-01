@@ -1,0 +1,30 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# IDE / user files
+.vs/
+.vscode/*
+!.vscode/mcp.json
+*.suo
+*.user
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+
+# Local database
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

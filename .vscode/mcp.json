@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "notes": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "${workspaceFolder}/src/Server",
+        "--",
+        "--stdio"
+      ]
+    }
+  }
+}
