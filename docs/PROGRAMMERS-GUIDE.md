@@ -1,6 +1,6 @@
 # McpStarter — Programmer's Guide
 
-> Part of a five-project .NET 10 starter suite: **MicroserviceStarter**, **RagStarter**, **BlockchainStarter**, **McpStarter**, **TunnelStarter**.
+> Part of a six-project .NET 10 starter suite: **MicroserviceStarter**, **RagStarter**, **BlockchainStarter**, **McpStarter**, **TunnelStarter**, **FileStudioStarter**.
 > This copy is self-contained (project chapter first, shared conventions after) so it travels with the repository.
 
 **Path:** `D:\McpStarter` · **Type:** MCP server (stdio + Streamable HTTP) ·
@@ -199,7 +199,7 @@ public async Task<object> DeleteNoteAsync(
 
 ## 8. The shared architecture
 
-All four use the same five layers and the same dependency rule:
+All six use the same five layers and the same dependency rule:
 
 ```
 Web / Api  →  Infrastructure  →  Application  →  Domain  →  SharedKernel
@@ -314,13 +314,13 @@ EF Core 10 projects. RagStarter and BlockchainStarter ship a local manifest
     --project src/Infrastructure --startup-project src/Api --output-dir Database/Migrations
 ```
 
-**Packages:** all four use Central Package Management (`Directory.Packages.props`).
+**Packages:** all six use Central Package Management (`Directory.Packages.props`).
 Add a version there once, then reference it by name only. Never put a version in a
 `.csproj`.
 
 ---
 
-## 11. Recipe: add a new feature (works in all four)
+## 11. Recipe: add a new feature (works in all six)
 
 1. **Domain** — add the entity + a `XxxErrors` class (+ a domain event if other code cares).
 2. **Infrastructure** — add `IEntityTypeConfiguration<T>` in `Database/Configurations`
